@@ -1,7 +1,18 @@
 Copyright (c) 2026 Pixel News Network (pnn.watch). All rights reserved.
 
-This repository and everything in it is proprietary. It is shared privately with the Amazon Developer Hackathon's
-sponsor, administrator, and judges for testing and evaluating this entry during the judging period, as the
-hackathon's rules require. No other right to use, copy, modify, distribute, or create derivative works is granted.
+This repository and everything in it (the source code, the artwork, and the documentation) is proprietary and
+confidential. It is shared privately with the Amazon Developer Hackathon's sponsor, administrator, and judges solely
+for testing and evaluating this entry, and as the hackathon's Official Rules otherwise require, and for nothing else.
+
+No other right is granted: no right to use, copy, modify, merge, publish, distribute, sublicense, sell, or create
+derivative works from any part of it, in whole or in part, without the copyright holder's written permission. Nothing
+here grants any right to the PNN service at pnn.watch, its content, or its systems, which are not part of this
+repository.
+
+"PNN", "Pixel News Network", the PNN logo, and PNN's characters and shows are the copyright holder's, and no right to
+them is granted.
 
 Third-party components keep their own licenses: the Gradle wrapper (Apache License 2.0).
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE.

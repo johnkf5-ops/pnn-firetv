@@ -1,4 +1,5 @@
 <resources>
     <string name="app_name">PNN</string>
+    <string name="tuning">TUNING IN</string>
     <string name="offline">PNN can\'t reach the station right now.\nCheck your connection, then press OK to try again.</string>
 </resources>

@@ -26,3 +26,21 @@ log (up to 10% bonus) and for Amazon's teams. Newest last.
   apostrophe in its usage message ("the stick's IP") broke the `${1:?...}` expansion; fixed. After that: one command,
   "Always allow" on the TV, installed and running in about a minute.
 
+
+## 2026-10-10: the demo video, and a scene that was black on the TV
+
+- **Video in the app's web content plays black.** A short `<video>` in the page (a 3D scene in one of our segments)
+  showed a black rectangle on the stick, with its sound and timing fine. Drawing the video into a canvas was black too,
+  and `screencap` returns a black screen while a video plays. Severity: high (a whole scene of the show). Workaround:
+  the video as a sequence of image frames drawn on the page's canvas. Suggestion: document how inline video works in
+  the Fire OS WebView, or make it work as in Chrome on Android.
+- **Recording the screen for the demo.** `adb shell screenrecord` is blocked on Fire OS; scrcpy over ADB works but gets
+  about 9 frames a second (the stick can't draw the app and encode at once), so anything moving fast stutters.
+  Severity: medium. Workaround: scrcpy for the device footage with the crawl hidden, plus the same page rendered frame
+  by frame on a computer. Suggestion: allow screen recording in developer mode, or document a capture setup.
+- **A song took 36 seconds to start.** A 3-minute MP3 at 44.1 kHz, decoded with Web Audio on the stick, took about 36
+  seconds before it could play. Severity: medium. Workaround: re-encoded at 48 kHz; it starts at once. Suggestion: note
+  the device's native sample rate, and the cost of resampling, in the media docs.
+- **Back on the home screen by accident.** While filming, a second Back press with nothing open left the app (as we
+  designed it), and the next key presses landed on the Fire TV home screen. Not a platform bug; noted for anyone
+  scripting a demo over ADB: send Menu to close panels, never Back twice.
